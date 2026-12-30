@@ -1,47 +1,51 @@
 {
- "made": 1798605275,
+ "made": 1798610230,
  "interface": {
-  "code": 17,
-  "name": "3.2",
+  "code": 18,
+  "name": "4.0",
   "needs": 0,
   "notes": {
    "en": [
-    "The first update that comes over the air.",
-    "Looks and works like 3.1, so you can try the update and the way back safely."
+    "Your phone and Hypermaterial for Windows find each other: screen, files, clipboard and find my phone.",
+    "Extensions with their own switches, and an editor for every value of the system.",
+    "A new group in Settings, System: Computer."
    ],
    "de": [
-    "Das erste Update, das übers Internet kommt.",
-    "Sieht aus und arbeitet wie 3.1. So kannst du Update und Rollback in Ruhe ausprobieren."
+    "Dein Handy und Hypermaterial für Windows finden zueinander: Bildschirm, Dateien, Zwischenablage und Handy finden.",
+    "Erweiterungen mit eigenen Schaltern und ein Editor für jeden Wert des Systems.",
+    "Eine neue Gruppe unter Einstellungen, System: Computer."
    ]
   },
   "files": {
    "arm64-v8a": {
-    "size": 49661397,
-    "sha256": "23be029db838eb93853ac4f393a087e71356e62faa43c947b677044f54d66285",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/3.2/interface-17-arm64-v8a.apk"
+    "size": 49706453,
+    "sha256": "15a69b9c70324f5d305612ce148c938eac70c224da556f2ac8bce41e5428c1bb",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.0/interface-18-arm64-v8a.apk"
    },
    "x86_64": {
-    "size": 50718114,
-    "sha256": "254be1760bcaf77da9b21d9a5b919ac7e415ef93841d264539d362683617e49e",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/3.2/interface-17-x86_64.apk"
+    "size": 50763170,
+    "sha256": "1b347ed486791ec6a88bd011d1c01928d07e0a819785cb4ac6024d7f946e967b",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.0/interface-18-x86_64.apk"
    }
   }
  },
  "updater": {
-  "code": 2,
-  "name": "1.1",
+  "code": 3,
+  "name": "1.2",
   "needs": 0,
   "notes": {
    "en": [
-    "The extension store and the way back."
+    "Two kinds of extensions with scripts: live and deep.",
+    "Takes deep changes back by itself if the phone does not start properly three times."
    ],
    "de": [
-    "Der Erweiterungs-Store und der Weg zurück."
+    "Zwei Arten von Erweiterungen mit Skripten: sofort und tief.",
+    "Nimmt tiefe Änderungen von selbst zurück, wenn das Handy dreimal nicht richtig startet."
    ]
   },
-  "size": 95623,
-  "sha256": "ffd340b54f6e0324d68fbb1f9733cddc2f9d470936eb2718acf3a8aff5fd91b2",
-  "url": "updater-2.apk"
+  "size": 224531,
+  "sha256": "d91795cb60bd55ce2ecc5e1e8152c93c4ff3637c03d367d6af55a4d7600b90ce",
+  "url": "updater-3.apk"
  },
  "extensions": [
   {
@@ -155,6 +159,82 @@
    "size": 3226,
    "sha256": "8e0dc5701028edcb0cf194e8e7d4a073b24827a88c399e9fb4fc19edd8620bb3",
    "url": "night-sky-1.json"
+  },
+  {
+   "id": "idontknow",
+   "code": 1,
+   "name": "1.0",
+   "needs": 18,
+   "kind": "deep",
+   "title": {
+    "en": [
+     "IDONTKNOW customizations"
+    ],
+    "de": [
+     "IDONTKNOW customizations"
+    ]
+   },
+   "about": {
+    "en": [
+     "Change literally anything: every setting and every value of every app."
+    ],
+    "de": [
+     "Ändere wirklich alles: jede Einstellung und jeden Wert jeder App."
+    ]
+   },
+   "notes": {
+    "en": [
+     "Ready-made switches for what people ask for most.",
+     "An editor for everything else: colours, sizes, switches, numbers and texts of Android and of every app.",
+     "Changes begin with a restart. Removing the extension takes all of them back."
+    ],
+    "de": [
+     "Fertige Schalter für das, was die meisten wollen.",
+     "Ein Editor für alles andere: Farben, Größen, Schalter, Zahlen und Texte von Android und jeder App.",
+     "Änderungen gelten ab einem Neustart. Entfernst du die Erweiterung, ist alles wieder wie vorher."
+    ]
+   },
+   "sign": "M140,180a12,12,0,1,1-12-12A12,12,0,0,1,140,180ZM128,72c-22.06,0-40,16.15-40,36v4a8,8,0,0,0,16,0v-4c0-11,10.77-20,24-20s24,9,24,20-10.77,20-24,20a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-.72c18.24-3.35,32-17.9,32-35.28C168,88.15,150.06,72,128,72Zm104,56A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z",
+   "size": 6382,
+   "sha256": "ca8e0e94296f74362f644118810f6c2ebed783be6877a5d94cc4113749b1aaa4",
+   "url": "idontknow-1.json"
+  },
+  {
+   "id": "calm-evenings",
+   "code": 1,
+   "name": "1.0",
+   "needs": 18,
+   "kind": "live",
+   "title": {
+    "en": [
+     "Calm evenings"
+    ],
+    "de": [
+     "Ruhige Abende"
+    ]
+   },
+   "about": {
+    "en": [
+     "Warm light and less noise, as soon as it gets late."
+    ],
+    "de": [
+     "Warmes Licht und weniger Lärm, sobald es spät wird."
+    ]
+   },
+   "notes": {
+    "en": [
+     "Works at once and without a restart.",
+     "In the morning everything is as it was."
+    ],
+    "de": [
+     "Wirkt sofort und ohne Neustart.",
+     "Am Morgen ist alles wieder wie vorher."
+    ]
+   },
+   "sign": "M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z",
+   "size": 3096,
+   "sha256": "4ddc0ea9dfe3aa41d5a64b48c742ddd3e730e2f048c871dde72051d04732463f",
+   "url": "calm-evenings-1.json"
   }
  ]
 }
