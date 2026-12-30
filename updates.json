@@ -1,51 +1,74 @@
 {
- "made": 1798619009,
+ "made": 1798626755,
  "interface": {
-  "code": 19,
-  "name": "4.1",
+  "code": 20,
+  "name": "4.2",
   "needs": 0,
   "notes": {
    "en": [
-    "Your own account: your computer finds the phone from anywhere, without a cable. Twelve words, no server that keeps it.",
-    "You decide by hand on the phone what your computer may do, up to every right.",
-    "New page in Settings, Accounts: Hypermaterial account."
+    "Hyperactivity: a game mode with filters, your own shaders, stronger light, and resolution and frame rate for each game.",
+    "AIanywhere: swipe from a lower corner to ask an assistant about whatever is on the screen. Needs a system that has the AIanywhere app.",
+    "New pages in Settings: Hyperactivity and AIanywhere."
    ],
    "de": [
-    "Dein eigenes Konto: Dein Computer findet das Handy von überall, ohne Kabel. Zwölf Wörter, kein Server, der es aufbewahrt.",
-    "Was dein Computer darf, entscheidest du von Hand am Handy, bis hin zu allen Rechten.",
-    "Neue Seite unter Einstellungen, Konten: Hypermaterial-Konto."
+    "Hyperactivity: ein Spielmodus mit Filtern, eigenen Shadern, stärkerem Licht sowie Auflösung und Bildrate für jedes Spiel.",
+    "AIanywhere: Wisch aus einer unteren Ecke und frag einen Assistenten zu allem, was auf dem Bildschirm ist. Braucht ein System, das die App AIanywhere enthält.",
+    "Neue Seiten in den Einstellungen: Hyperactivity und AIanywhere."
    ]
   },
   "files": {
    "arm64-v8a": {
-    "size": 51095177,
-    "sha256": "e80adbfef90619d6624b3dc6b31d3720d5c60dfc8a79b88058561972f5272d6c",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.1/interface-19-arm64-v8a.apk"
+    "size": 51226370,
+    "sha256": "b67cc5956af191a440684f98f2c00f9ea691cf3663e2e501086bb411a488c510",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.2/interface-20-arm64-v8a.apk"
    },
    "x86_64": {
-    "size": 52180560,
-    "sha256": "da4e292770f85a529c5a9c252e176c5bdc0f01d0c20de7e10f411e836e07d0c7",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.1/interface-19-x86_64.apk"
+    "size": 52315849,
+    "sha256": "a22f258d33ee51a09d4d6fff3e79b321b937b9e7d220c1e945dc6b895c79b064",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.2/interface-20-x86_64.apk"
+   }
+  }
+ },
+ "ai": {
+  "code": 1,
+  "name": "1.0",
+  "needs": 0,
+  "notes": {
+   "en": [
+    "Assistants from the internet or on the phone itself, sharper photos, and a camera with AI zoom and live mode."
+   ],
+   "de": [
+    "Assistenten aus dem Internet oder direkt auf dem Handy, schärfere Fotos und eine Kamera mit KI-Zoom und Live-Modus."
+   ]
+  },
+  "files": {
+   "arm64-v8a": {
+    "size": 42161563,
+    "sha256": "1065868d89d77496c716ed16e66d6b3f6fbfcf79f58e62e92c5777278f2991f2",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.2/ai-1-arm64-v8a.apk"
+   },
+   "x86_64": {
+    "size": 63559046,
+    "sha256": "ca348a3fe933af6093d41dacf47e57e4f82f92f12d02cd72c346fadfcef008f5",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.2/ai-1-x86_64.apk"
    }
   }
  },
  "updater": {
-  "code": 4,
-  "name": "1.3",
+  "code": 5,
+  "name": "1.4",
   "needs": 0,
   "notes": {
    "en": [
-    "Holds the connection to your computer, encrypted from end to end.",
-    "Can install apps your computer sends, if you allowed it every right."
+    "Keeps AIanywhere up to date as well."
    ],
    "de": [
-    "Hält die Verbindung zu deinem Computer, von Ende zu Ende verschlüsselt.",
-    "Kann Apps installieren, die dein Computer schickt, wenn du ihm alle Rechte gegeben hast."
+    "Hält jetzt auch AIanywhere aktuell."
    ]
   },
   "size": 23826256,
-  "sha256": "19f7b2279af483593bfe58b3e5db3f76672e6d9063b2f400fe091709e698175d",
-  "url": "updater-4.apk"
+  "sha256": "d0a7ea28ef75bc66b81159815d19edc8af54702afb3e731d985b86af518b7d66",
+  "url": "updater-5.apk"
  },
  "extensions": [
   {
