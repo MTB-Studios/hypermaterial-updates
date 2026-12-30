@@ -1,0 +1,160 @@
+{
+ "made": 1798605275,
+ "interface": {
+  "code": 17,
+  "name": "3.2",
+  "needs": 0,
+  "notes": {
+   "en": [
+    "The first update that comes over the air.",
+    "Looks and works like 3.1, so you can try the update and the way back safely."
+   ],
+   "de": [
+    "Das erste Update, das übers Internet kommt.",
+    "Sieht aus und arbeitet wie 3.1. So kannst du Update und Rollback in Ruhe ausprobieren."
+   ]
+  },
+  "files": {
+   "arm64-v8a": {
+    "size": 49661397,
+    "sha256": "23be029db838eb93853ac4f393a087e71356e62faa43c947b677044f54d66285",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/3.2/interface-17-arm64-v8a.apk"
+   },
+   "x86_64": {
+    "size": 50718114,
+    "sha256": "254be1760bcaf77da9b21d9a5b919ac7e415ef93841d264539d362683617e49e",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/3.2/interface-17-x86_64.apk"
+   }
+  }
+ },
+ "updater": {
+  "code": 2,
+  "name": "1.1",
+  "needs": 0,
+  "notes": {
+   "en": [
+    "The extension store and the way back."
+   ],
+   "de": [
+    "Der Erweiterungs-Store und der Weg zurück."
+   ]
+  },
+  "size": 95623,
+  "sha256": "ffd340b54f6e0324d68fbb1f9733cddc2f9d470936eb2718acf3a8aff5fd91b2",
+  "url": "updater-2.apk"
+ },
+ "extensions": [
+  {
+   "id": "ios-style",
+   "code": 1,
+   "name": "1.0",
+   "needs": 16,
+   "title": {
+    "en": [
+     "iOS style"
+    ],
+    "de": [
+     "iOS-Stil"
+    ]
+   },
+   "about": {
+    "en": [
+     "Square icons with soft corners, a dock and a large clock."
+    ],
+    "de": [
+     "Eckige Symbole mit weichen Kanten, ein Dock und eine große Uhr."
+    ]
+   },
+   "notes": {
+    "en": [
+     "Every stone becomes a square with soft corners: home screen, control centre, app list and settings.",
+     "Icons in their own colours, with their names below.",
+     "A dock for the four apps you use most.",
+     "A large clock on the home screen and the lock screen."
+    ],
+    "de": [
+     "Aus jedem Stein wird ein Quadrat mit weichen Ecken: Startbildschirm, Kontrollzentrum, App-Liste und Einstellungen.",
+     "Symbole in ihren eigenen Farben, der Name steht darunter.",
+     "Ein Dock für die vier Apps, die du am meisten nutzt.",
+     "Eine große Uhr auf Start- und Sperrbildschirm."
+    ]
+   },
+   "sign": "M120,56v48a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V56A16,16,0,0,1,56,40h48A16,16,0,0,1,120,56Zm80-16H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm-96,96H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm96,0H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,200,136Z",
+   "size": 1607,
+   "sha256": "b68b51954b669d1c7e3581c6316f795ec7808d00ec1e663df817a09bcfc2fe49",
+   "url": "ios-style-1.json"
+  },
+  {
+   "id": "smooth-gaming",
+   "code": 1,
+   "name": "1.0",
+   "needs": 16,
+   "title": {
+    "en": [
+     "Smooth gaming"
+    ],
+    "de": [
+     "Flüssig spielen"
+    ]
+   },
+   "about": {
+    "en": [
+     "While you play, the whole phone works for the game."
+    ],
+    "de": [
+     "Solange du spielst, arbeitet das ganze Handy für das Spiel."
+    ]
+   },
+   "notes": {
+    "en": [
+     "It starts by itself when you open a game and ends when you leave it.",
+     "Swiping out of a game always takes two swipes."
+    ],
+    "de": [
+     "Startet von selbst, wenn du ein Spiel öffnest, und endet, wenn du es verlässt.",
+     "Aus einem Spiel kommst du immer erst mit dem zweiten Wischen heraus."
+    ]
+   },
+   "sign": "M247.44,173.75a.68.68,0,0,0,0-.14L231.05,89.44c0-.06,0-.12,0-.18A60.08,60.08,0,0,0,172,40H83.89a59.88,59.88,0,0,0-59,49.52L8.58,173.61a.68.68,0,0,0,0,.14,36,36,0,0,0,60.9,31.71l.35-.37L109.52,160h37l39.71,45.09c.11.13.23.25.35.37A36.08,36.08,0,0,0,212,216a36,36,0,0,0,35.43-42.25ZM104,112H96v8a8,8,0,0,1-16,0v-8H72a8,8,0,0,1,0-16h8V88a8,8,0,0,1,16,0v8h8a8,8,0,0,1,0,16Zm40-8a8,8,0,0,1,8-8h24a8,8,0,0,1,0,16H152A8,8,0,0,1,144,104Zm84.37,87.47a19.84,19.84,0,0,1-12.9,8.23A20.09,20.09,0,0,1,198,194.31L167.8,160H172a60,60,0,0,0,51-28.38l8.74,45A19.82,19.82,0,0,1,228.37,191.47Z",
+   "size": 2180,
+   "sha256": "e41eeb7246e895bab9cb59f56373814aea4ef6c8a46437251f3d5c72b3280e80",
+   "url": "smooth-gaming-1.json"
+  },
+  {
+   "id": "night-sky",
+   "code": 1,
+   "name": "1.0",
+   "needs": 16,
+   "title": {
+    "en": [
+     "Night sky"
+    ],
+    "de": [
+     "Sternenhimmel"
+    ]
+   },
+   "about": {
+    "en": [
+     "Stars behind your home screen that drift when you come home."
+    ],
+    "de": [
+     "Sterne hinter dem Startbildschirm, die ziehen, wenn du nach Hause kommst."
+    ]
+   },
+   "notes": {
+    "en": [
+     "The stars move for a few seconds and then rest, so they hardly use the battery.",
+     "Your own photo stays in front of it, if you have chosen one."
+    ],
+    "de": [
+     "Die Sterne ziehen ein paar Sekunden und ruhen dann, so kosten sie kaum Akku.",
+     "Hast du ein eigenes Foto gewählt, bleibt es davor."
+    ]
+   },
+   "sign": "M240,96a8,8,0,0,1-8,8H216v16a8,8,0,0,1-16,0V104H184a8,8,0,0,1,0-16h16V72a8,8,0,0,1,16,0V88h16A8,8,0,0,1,240,96ZM144,56h8v8a8,8,0,0,0,16,0V56h8a8,8,0,0,0,0-16h-8V32a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16Zm65.14,94.33A88.07,88.07,0,0,1,105.67,46.86a8,8,0,0,0-10.6-9.06A96,96,0,1,0,218.2,160.93a8,8,0,0,0-9.06-10.6Z",
+   "size": 3226,
+   "sha256": "8e0dc5701028edcb0cf194e8e7d4a073b24827a88c399e9fb4fc19edd8620bb3",
+   "url": "night-sky-1.json"
+  }
+ ]
+}
