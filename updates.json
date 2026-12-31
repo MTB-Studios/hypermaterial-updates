@@ -1,37 +1,27 @@
 {
- "made": 1798652534,
+ "made": 1798697334,
  "interface": {
-  "code": 22,
-  "name": "4.4",
+  "code": 23,
+  "name": "4.5",
   "needs": 0,
   "notes": {
    "en": [
-    "Smoother: the app list, settings and pages follow your finger more closely, and pages glide on with its speed.",
-    "Extensions can now change the whole look: home screen, control centre, notifications, lock screen, settings and switches. Without one, Hypermaterial stays as it is.",
-    "New in the extension store: the iOS 27 experience with liquid glass and Dynamic Island, the One UI 9 experience, and Glaswerk. Removing one brings your own look back.",
-    "Fixed: the panel sometimes did not open when the phone was busy.",
-    "Fixed: with the phone sideways, the time stood behind the camera.",
-    "Fixed: recents could show the picture of another app."
+    "Fixed: in the iOS 27 experience, swiping up on the home screen did nothing. It now opens your recent apps."
    ],
    "de": [
-    "Flüssiger: Die App-Liste, die Einstellungen und Seiten folgen deinem Finger genauer, und Seiten gleiten mit seinem Schwung weiter.",
-    "Erweiterungen können jetzt das ganze Aussehen ändern: Startbildschirm, Kontrollzentrum, Mitteilungen, Sperrbildschirm, Einstellungen und Schalter. Ohne Erweiterung bleibt Hypermaterial, wie es ist.",
-    "Neu im Erweiterungs-Store: das iOS-27-Erlebnis mit flüssigem Glas und Dynamic Island, das One-UI-9-Erlebnis und Glaswerk. Entfernst du eine, ist dein eigenes Aussehen wieder da.",
-    "Behoben: Das Kontrollzentrum ging manchmal nicht auf, wenn das Handy beschäftigt war.",
-    "Behoben: Im Querformat stand die Uhrzeit hinter der Kamera.",
-    "Behoben: In den letzten Apps konnte das Bild einer anderen App stehen."
+    "Behoben: Im iOS-27-Erlebnis tat Hochwischen auf dem Startbildschirm nichts. Jetzt öffnet es deine letzten Apps."
    ]
   },
   "files": {
    "arm64-v8a": {
     "size": 52411022,
-    "sha256": "9c0fcb8e7c85062b2232f80bd38997bf217f88d7646a49f63fd73089e8c86864",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.4/interface-22-arm64-v8a.apk"
+    "sha256": "09453c3ec60961cca72f565b1bfdaf6e739fca8a57309e9df1d7f12fb7f3c450",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.5/interface-23-arm64-v8a.apk"
    },
    "x86_64": {
     "size": 53500501,
-    "sha256": "d286f09be3e7198eecb5e12fd11f69592bb8bd4254a8ecc5445136b296d2a140",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.4/interface-22-x86_64.apk"
+    "sha256": "9c3688494c2c141f2aab431e2c2a4c81caa0f4db015d7d3eb78884c84f79d156",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.5/interface-23-x86_64.apk"
    }
   }
  },
