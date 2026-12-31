@@ -1,31 +1,31 @@
 {
- "made": 1798705553,
+ "made": 1798708943,
  "interface": {
-  "code": 25,
-  "name": "4.7",
+  "code": 26,
+  "name": "4.8",
   "needs": 0,
   "notes": {
    "en": [
-    "Fixed: the Dynamic Island was missing on the Poco X7 Pro in the iOS 27 look.",
-    "New: swipe up from the lower right corner for Circle to Search (needs system 1.1), from the lower left corner for AIanywhere.",
-    "New: one clipboard for phone and computer, without a cable. Switch it on in your Hypermaterial account. Copying from the phone to the computer needs system 1.1, and Hypermaterial for Windows 1.3.0 on the computer."
+    "Fixed: in games and other full-screen apps the status bar and the control centre could not be reached. Swipe down from the upper edge once and the bar comes back for a moment, pull again and the control centre opens.",
+    "The Glaswerk look now has a control centre of its own for a phone held sideways.",
+    "Pulling down twice no longer closes the control centre again."
    ],
    "de": [
-    "Behoben: Im iOS-27-Look fehlte auf dem Poco X7 Pro die Dynamic Island.",
-    "Neu: Von der rechten unteren Ecke nach oben wischen öffnet Circle to Search (braucht System 1.1), von der linken AIanywhere.",
-    "Neu: Eine Zwischenablage für Handy und Computer, ohne Kabel. Einschalten in deinem Hypermaterial-Konto. Vom Handy zum Computer braucht es System 1.1, und am Computer Hypermaterial für Windows 1.3.0."
+    "Behoben: In Spielen und anderen Vollbild-Apps kam man nicht an Statusleiste und Kontrollzentrum. Einmal von oben wischen holt die Leiste kurz zurück, noch einmal ziehen öffnet das Kontrollzentrum.",
+    "Der Glaswerk-Look hat jetzt ein eigenes Kontrollzentrum für das quer gehaltene Handy.",
+    "Zweimal nach unten ziehen schließt das Kontrollzentrum nicht mehr."
    ]
   },
   "files": {
    "arm64-v8a": {
     "size": 52431502,
-    "sha256": "d64ee6e3d754e332005c8f3bffce8f3e8e989311066402fa3abadab4f29db947",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.7/interface-25-arm64-v8a.apk"
+    "sha256": "02d8416d05ab17a0ab5ec7673c9eef33ab6ab537f84340e10c47b037749f3018",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.8/interface-26-arm64-v8a.apk"
    },
    "x86_64": {
-    "size": 53516885,
-    "sha256": "b1e3f9d00495dfc602df2f2c38eca80809f2a432a950033964cb071a52b21025",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.7/interface-25-x86_64.apk"
+    "size": 53520981,
+    "sha256": "c8a9dfd83b5b4868e8d69f842e87fe77b2cd850124a37feafaa6a2f1af396340",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.8/interface-26-x86_64.apk"
    }
   }
  },
