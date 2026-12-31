@@ -1,31 +1,37 @@
 {
- "made": 1798626755,
+ "made": 1798652534,
  "interface": {
-  "code": 20,
-  "name": "4.2",
+  "code": 22,
+  "name": "4.4",
   "needs": 0,
   "notes": {
    "en": [
-    "Hyperactivity: a game mode with filters, your own shaders, stronger light, and resolution and frame rate for each game.",
-    "AIanywhere: swipe from a lower corner to ask an assistant about whatever is on the screen. Needs a system that has the AIanywhere app.",
-    "New pages in Settings: Hyperactivity and AIanywhere."
+    "Smoother: the app list, settings and pages follow your finger more closely, and pages glide on with its speed.",
+    "Extensions can now change the whole look: home screen, control centre, notifications, lock screen, settings and switches. Without one, Hypermaterial stays as it is.",
+    "New in the extension store: the iOS 27 experience with liquid glass and Dynamic Island, the One UI 9 experience, and Glaswerk. Removing one brings your own look back.",
+    "Fixed: the panel sometimes did not open when the phone was busy.",
+    "Fixed: with the phone sideways, the time stood behind the camera.",
+    "Fixed: recents could show the picture of another app."
    ],
    "de": [
-    "Hyperactivity: ein Spielmodus mit Filtern, eigenen Shadern, stärkerem Licht sowie Auflösung und Bildrate für jedes Spiel.",
-    "AIanywhere: Wisch aus einer unteren Ecke und frag einen Assistenten zu allem, was auf dem Bildschirm ist. Braucht ein System, das die App AIanywhere enthält.",
-    "Neue Seiten in den Einstellungen: Hyperactivity und AIanywhere."
+    "Flüssiger: Die App-Liste, die Einstellungen und Seiten folgen deinem Finger genauer, und Seiten gleiten mit seinem Schwung weiter.",
+    "Erweiterungen können jetzt das ganze Aussehen ändern: Startbildschirm, Kontrollzentrum, Mitteilungen, Sperrbildschirm, Einstellungen und Schalter. Ohne Erweiterung bleibt Hypermaterial, wie es ist.",
+    "Neu im Erweiterungs-Store: das iOS-27-Erlebnis mit flüssigem Glas und Dynamic Island, das One-UI-9-Erlebnis und Glaswerk. Entfernst du eine, ist dein eigenes Aussehen wieder da.",
+    "Behoben: Das Kontrollzentrum ging manchmal nicht auf, wenn das Handy beschäftigt war.",
+    "Behoben: Im Querformat stand die Uhrzeit hinter der Kamera.",
+    "Behoben: In den letzten Apps konnte das Bild einer anderen App stehen."
    ]
   },
   "files": {
    "arm64-v8a": {
-    "size": 51226370,
-    "sha256": "b67cc5956af191a440684f98f2c00f9ea691cf3663e2e501086bb411a488c510",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.2/interface-20-arm64-v8a.apk"
+    "size": 52411022,
+    "sha256": "9c0fcb8e7c85062b2232f80bd38997bf217f88d7646a49f63fd73089e8c86864",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.4/interface-22-arm64-v8a.apk"
    },
    "x86_64": {
-    "size": 52315849,
-    "sha256": "a22f258d33ee51a09d4d6fff3e79b321b937b9e7d220c1e945dc6b895c79b064",
-    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.2/interface-20-x86_64.apk"
+    "size": 53500501,
+    "sha256": "d286f09be3e7198eecb5e12fd11f69592bb8bd4254a8ecc5445136b296d2a140",
+    "url": "https://github.com/MTB-Studios/hypermaterial-updates/releases/download/4.4/interface-22-x86_64.apk"
    }
   }
  },
@@ -73,43 +79,142 @@
  "extensions": [
   {
    "id": "ios-style",
-   "code": 1,
-   "name": "1.0",
-   "needs": 16,
+   "code": 2,
+   "name": "2.0",
+   "needs": 21,
+   "kind": "look",
    "title": {
     "en": [
-     "iOS style"
+     "iOS 27 experience"
     ],
     "de": [
-     "iOS-Stil"
+     "iOS-27-Erlebnis"
     ]
    },
    "about": {
     "en": [
-     "Square icons with soft corners, a dock and a large clock."
+     "For everyone who comes from an iPhone: real glass, familiar gestures, everything where you expect it."
     ],
     "de": [
-     "Eckige Symbole mit weichen Kanten, ein Dock und eine große Uhr."
+     "Für alle, die vom iPhone kommen: echtes Glas, vertraute Gesten und alles da, wo du es erwartest."
     ]
    },
    "notes": {
     "en": [
-     "Every stone becomes a square with soft corners: home screen, control centre, app list and settings.",
-     "Icons in their own colours, with their names below.",
-     "A dock for the four apps you use most.",
-     "A large clock on the home screen and the lock screen."
+     "Glass that bends the wallpaper behind it: dock, clock, buttons and notifications. One slider takes it from clear to tinted.",
+     "Home screen with dock, folders, widgets and wobbling icons while you arrange it. App library behind the last page, search when you pull down.",
+     "Control Centre on the right with pages for music and connections, and controls you add, move and remove yourself. Notifications on the left, open apps as a stack of cards.",
+     "Dynamic Island around the camera: song, timer, call and progress at a glance. Tap to open, hold for the large card.",
+     "Lock screen with a large glass clock, code keys of glass, torch and camera at the bottom.",
+     "Switches and sliders of liquid glass: touch the knob and it turns into a clear drop that you can pull across.",
+     "Settings with search at the lower edge, power menu, volume and pop-ups in the same style.",
+     "Drawn by us from scratch: no icons, pictures or typefaces from Apple. Your apps keep their own icons."
     ],
     "de": [
-     "Aus jedem Stein wird ein Quadrat mit weichen Ecken: Startbildschirm, Kontrollzentrum, App-Liste und Einstellungen.",
-     "Symbole in ihren eigenen Farben, der Name steht darunter.",
-     "Ein Dock für die vier Apps, die du am meisten nutzt.",
-     "Eine große Uhr auf Start- und Sperrbildschirm."
+     "Glas, das den Hintergrund dahinter bricht: Dock, Uhr, Knöpfe und Mitteilungen. Ein Regler führt von klar bis getönt.",
+     "Startbildschirm mit Dock, Ordnern, Widgets und wackelnden Symbolen beim Anordnen. App-Mediathek hinter der letzten Seite, Suche beim Herunterziehen.",
+     "Kontrollzentrum rechts mit Seiten für Musik und Verbindungen und mit Schaltern, die du selbst hinzufügst, verschiebst und entfernst. Mitteilungen links, offene Apps als Kartenstapel.",
+     "Dynamic Island um die Kamera: Lied, Timer, Anruf und Fortschritt auf einen Blick. Tippen öffnet die App, Halten zeigt die große Karte.",
+     "Sperrbildschirm mit großer Glasuhr, Codetasten aus Glas, Taschenlampe und Kamera unten.",
+     "Schalter und Regler aus flüssigem Glas: Berührst du den Knopf, wird er zu einem klaren Tropfen, den du hinüberziehen kannst.",
+     "Einstellungen mit Suche am unteren Rand, Ein/Aus-Menü, Lautstärke und Fenster im selben Stil.",
+     "Von uns neu gezeichnet: keine Symbole, Bilder oder Schriften von Apple. Deine Apps behalten ihre eigenen Symbole."
     ]
    },
    "sign": "M120,56v48a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V56A16,16,0,0,1,56,40h48A16,16,0,0,1,120,56Zm80-16H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm-96,96H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm96,0H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,200,136Z",
-   "size": 1607,
-   "sha256": "b68b51954b669d1c7e3581c6316f795ec7808d00ec1e663df817a09bcfc2fe49",
-   "url": "ios-style-1.json"
+   "size": 2793,
+   "sha256": "b745731ef1daededf6ecf9c865da0facd30f9b30bad3622f19b6d92a6f81750d",
+   "url": "ios-style-2.json"
+  },
+  {
+   "id": "one-ui",
+   "code": 1,
+   "name": "1.0",
+   "needs": 21,
+   "kind": "look",
+   "title": {
+    "en": [
+     "One UI 9 experience"
+    ],
+    "de": [
+     "One-UI-9-Erlebnis"
+    ]
+   },
+   "about": {
+    "en": [
+     "For everyone who is used to a Samsung: the same places, the same gestures, the same calm cards."
+    ],
+    "de": [
+     "Für alle, die ein Samsung gewohnt sind: dieselben Plätze, dieselben Gesten, dieselben ruhigen Karten."
+    ]
+   },
+   "notes": {
+    "en": [
+     "Home screen with favourites, a large clock and search. Swipe up for all apps in pages, swipe down for the panel.",
+     "Quick panel as a floating card: Wi-Fi and Bluetooth as pills, round buttons, thick sliders for brightness and volume.",
+     "Notifications as white cards with settings and clear all below them.",
+     "Lock screen with the clock on top, a pill for what is playing and a shortcut in each corner.",
+     "Settings with large headings, rounded cards and signs in colour. Open apps side by side with “Close all”.",
+     "Drawn by us from scratch: no icons, pictures or typefaces from Samsung. Your apps keep their own icons."
+    ],
+    "de": [
+     "Startbildschirm mit Favoriten, großer Uhr und Suche. Nach oben wischen für alle Apps in Seiten, nach unten für das Feld.",
+     "Schnellfeld als schwebende Karte: WLAN und Bluetooth als Kapseln, runde Knöpfe, dicke Regler für Helligkeit und Lautstärke.",
+     "Benachrichtigungen als helle Karten, darunter Einstellungen und „Alle löschen“.",
+     "Sperrbildschirm mit der Uhr oben, einer Kapsel für die Wiedergabe und je einer Verknüpfung in den Ecken.",
+     "Einstellungen mit großen Überschriften, runden Karten und farbigen Zeichen. Offene Apps nebeneinander mit „Alle schließen“.",
+     "Von uns neu gezeichnet: keine Symbole, Bilder oder Schriften von Samsung. Deine Apps behalten ihre eigenen Symbole."
+    ]
+   },
+   "sign": "M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM128,212a12,12,0,1,1,12-12A12,12,0,0,1,128,212Z",
+   "size": 1887,
+   "sha256": "ed282630a17c30d81f18e531a606085257ee693edc9d7e96b05417bbdd082987",
+   "url": "one-ui-1.json"
+  },
+  {
+   "id": "glaswerk",
+   "code": 1,
+   "name": "1.0",
+   "needs": 21,
+   "kind": "look",
+   "title": {
+    "en": [
+     "Glaswerk"
+    ],
+    "de": [
+     "Glaswerk"
+    ]
+   },
+   "about": {
+    "en": [
+     "How it all began: apps, clock and controls as cast glass in front of a lit wall."
+    ],
+    "de": [
+     "Wie alles anfing: Apps, Uhr und Schalter als gegossenes Glas vor einer beleuchteten Wand."
+    ]
+   },
+   "notes": {
+    "en": [
+     "Every app is a piece of coloured glass that bends the light, with thickness, frosting and shape to choose.",
+     "Eight clocks: cast numerals, words, sunlight, a dial, beads and a numeral that fills up in the course of the hour.",
+     "All apps come up out of a pool, and slide along the letters at the bottom edge to find one.",
+     "The original control centre with lenses and tubes of coloured liquid, now everywhere. The same wall on the lock screen.",
+     "Open apps as an open book of glass pages.",
+     "Hold the wall to change glass, clock, wall and light."
+    ],
+    "de": [
+     "Jede App ist ein Stück farbiges Glas, das das Licht bricht. Dicke, Mattierung und Form sind wählbar.",
+     "Acht Uhren: gegossene Ziffern, Wörter, Sonnenlicht, Zifferblatt, Perlen und eine Ziffer, die sich im Lauf der Stunde füllt.",
+     "Alle Apps steigen aus einem Becken auf; über die Buchstaben am unteren Rand findest du jede sofort.",
+     "Das ursprüngliche Kontrollzentrum mit Linsen und Röhren voller farbiger Flüssigkeit, jetzt überall. Dieselbe Wand auf dem Sperrbildschirm.",
+     "Offene Apps als aufgeschlagenes Buch mit Seiten aus Glas.",
+     "Halte die Wand gedrückt, um Glas, Uhr, Wand und Licht zu ändern."
+    ]
+   },
+   "sign": "M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75Z",
+   "size": 1699,
+   "sha256": "16b9665bfbf1c22933b88e59abf713bd1969c17c81abc6332c42e4a8351a23e4",
+   "url": "glaswerk-1.json"
   },
   {
    "id": "smooth-gaming",
